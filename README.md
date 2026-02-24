@@ -25,7 +25,7 @@ The repository contains:
 ---
 
 ## Repository Structure
-
+```
 skin-lesion-classification/
 │
 ├── notebooks/
@@ -41,7 +41,7 @@ skin-lesion-classification/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-
+```
 ---
 
 ## Model
